@@ -2,7 +2,7 @@
   {
     "packageName": "com.movies321uk.skystream",
     "name": "321Movies UK",
-    "version": 10,
+    "version": 12,
     "baseUrl": "https://321movies.pro",
     "description": "321Movies UK — movies & TV series from 321movies.xyz (the new home of 321movies.co.uk; TMDB catalog). Real HLS sources from the site's own player (Cascade, StreamAggregator, Surge, Movy…), each probed before it is offered; Hindi audio first.",
     "authors": [
@@ -16,12 +16,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.movies321uk.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.movies321uk.skystream.sky"
   },
   {
     "packageName": "com.allinone.tjplugins",
     "name": "All-in-one",
-    "version": 56,
+    "version": 62,
     "baseUrl": "https://github.com/Skywave22/TJ-Plugins",
     "description": "Every TJ-Plugins source in one: merged home rows, one search across 23 sites, and every working link for a title collected from all sites that have it (movies, series, Hindi dubbed, anime, K-drama, Hindi serials).",
     "authors": [
@@ -43,12 +43,12 @@
       "Anime"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.allinone.tjplugins.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.allinone.tjplugins.sky"
   },
   {
     "packageName": "com.anihype.skystream",
     "name": "AniHype",
-    "version": 6,
+    "version": 8,
     "baseUrl": "https://anihype.sbs",
     "description": "AniHype (anihype.sbs) - anime with the site's rows (Trending, Airing now, Latest releases, Most popular, Highest rated, Top rated this year, Coming soon, Movies, Action, Fantasy, Romance, Comedy, Sci-Fi, All-time favourites), search and episode titles. Streams from Vidly (1080p HLS + subtitles), Mikaza (Kira/Naoka Sub & Dub + Haiku Hindi Dub), TryEmbed, Katana, Uqload and Orion. Every link is checked before it is shown.",
     "authors": [
@@ -65,12 +65,12 @@
       "Anime",
       "AnimeMovie"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.anihype.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.anihype.skystream.sky"
   },
   {
     "packageName": "com.bingr.skystream",
     "name": "Bingr",
-    "version": 6,
+    "version": 8,
     "baseUrl": "https://bingr.ac",
     "domains": [
       {
@@ -98,12 +98,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.bingr.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.bingr.skystream.sky"
   },
   {
     "packageName": "com.cinefreak.skystream",
     "name": "CineFreak",
-    "version": 15,
+    "version": 17,
     "baseUrl": "https://cinefreak.ch",
     "description": "CineFreak — Hindi, English, dual-audio movies, web series & K-Drama. Catalog and search from the site's own index, live domain auto-detected. Plays CineFreak's own 480p/720p/1080p/4K files: CineCloud opens without the check, and SkyStream passes the player's Cloudflare check by itself (needs SkyStream v2.9.0+).",
     "authors": [
@@ -128,12 +128,12 @@
         "url": "https://cinefreak.net"
       }
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.cinefreak.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.cinefreak.skystream.sky"
   },
   {
     "packageName": "com.cinehd.skystream",
     "name": "CineHD",
-    "version": 15,
+    "version": 17,
     "baseUrl": "https://cinehd.vc",
     "description": "CineHD (cinehd.vc) — movies & series from a TMDB catalog with many servers per title (MhPly/AwsPly Hindi, Nitro multi-audio, HDHub, Rock HLS, MovieBox, VidAPI…). Every link is checked before it is shown; Hindi first.",
     "authors": [
@@ -146,12 +146,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.cinehd.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.cinehd.skystream.sky"
   },
   {
     "packageName": "com.cinejoy.skystream",
     "name": "CineJoy",
-    "version": 10,
+    "version": 12,
     "baseUrl": "https://cinejoy.pk",
     "description": "CineJoy (cinejoy.pk) — movies & series from a TMDB catalog (Netflix/Prime rows) with many servers per title: Nitro multi-audio, MhPly/AwsPly Hindi, HDHub, VidAPI, MovieBox, Rock HLS. Links are checked before they are shown.",
     "authors": [
@@ -164,12 +164,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.cinejoy.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.cinejoy.skystream.sky"
   },
   {
     "packageName": "com.cinezo.skystream",
     "name": "Cinezo",
-    "version": 7,
+    "version": 9,
     "baseUrl": "https://cinezo.gd",
     "description": "Cinezo (cinezo.gd, formerly cinezo.net) - the site's catalog (Trending, Hot Today, Popular, In Theaters, On Air, Top Rated, Netflix, Prime, HBO, Disney+, Apple TV+, Hindi, genres) with direct streams from its VidNest and ScreenScape servers: Hindi dubs, multi-audio, English, up to 4K, with subtitles. Hindi first; every link is checked before it is shown.",
     "authors": [
@@ -186,12 +186,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.cinezo.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.cinezo.skystream.sky"
   },
   {
     "packageName": "com.desidubanime.skystream",
     "name": "DesiDubAnime",
-    "version": 6,
+    "version": 8,
     "baseUrl": "https://www.desidubanime.me",
     "description": "DesiDubAnime (desidubanime.me) - Hindi, Tamil, Telugu and multi-audio dubbed anime series and movies. Full episode lists with titles, played as HLS from the site's own P2PPlay (Cloudflare and direct) and VidMoly servers with English subtitles; each link is checked before it is shown.",
     "authors": [
@@ -208,12 +208,12 @@
       "TvSeries"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.desidubanime.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.desidubanime.skystream.sky"
   },
   {
     "packageName": "com.fmoviess.skystream",
     "name": "FMoviess",
-    "version": 11,
+    "version": 13,
     "baseUrl": "https://fmoviess.tv",
     "domains": [
       {
@@ -234,12 +234,12 @@
       "Anime"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.fmoviess.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.fmoviess.skystream.sky"
   },
   {
     "packageName": "com.hicine.skystream",
     "name": "HiCine",
-    "version": 16,
+    "version": 18,
     "baseUrl": "https://api.hicine.sbs",
     "domains": [
       {
@@ -261,12 +261,12 @@
       "Anime"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.hicine.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.hicine.skystream.sky"
   },
   {
     "packageName": "com.histream.skystream",
     "name": "HiStream",
-    "version": 5,
+    "version": 7,
     "baseUrl": "https://histream.lol",
     "description": "HiStream (histream.lol) - the site's catalog (Trending, Popular series & movies, Bollywood, Hindi series, Anime, and every platform row: Netflix, Prime Video, JioHotstar, ZEE5, SonyLIV, Apple TV+, MX Player, Hoichoi, Lionsgate Play) with its player's servers: Hindi first, then English, Tamil and more, up to 4K. Every link is checked before it is shown.",
     "authors": [
@@ -285,12 +285,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.histream.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.histream.skystream.sky"
   },
   {
     "packageName": "com.kdramamaza.skystream",
     "name": "KDramaMaza",
-    "version": 17,
+    "version": 19,
     "baseUrl": "https://kdramasmaza.net",
     "description": "KDramaMaza (kdramasmaza.net) — Korean, Chinese, Turkish & Japanese dramas plus anime in Hindi/Urdu dub. Full episode lists with direct HubCloud and GDFlix (Instant / Drive) files, checked before they are shown.",
     "authors": [
@@ -304,12 +304,12 @@
     "categories": [
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.kdramamaza.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.kdramamaza.skystream.sky"
   },
   {
     "packageName": "com.kmmovies.skystream",
     "name": "KMMovies",
-    "version": 6,
+    "version": 8,
     "baseUrl": "https://kmmovies.boats",
     "description": "KMMovies (kmmovies.beer, new home of Khatrimaza) — Bollywood, Hollywood, South, Hindi-dubbed and dual-audio movies plus web series. Direct KMCLOUD files (R2 / Google Drive), checked before they are shown. Series play as one file per season.",
     "authors": [
@@ -323,12 +323,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.kmmovies.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.kmmovies.skystream.sky"
   },
   {
     "packageName": "com.katdrama.skystream",
     "name": "KatDrama",
-    "version": 8,
+    "version": 10,
     "baseUrl": "https://new.katdrama.my",
     "domains": [
       {
@@ -351,12 +351,12 @@
       "Movies"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.katdrama.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.katdrama.skystream.sky"
   },
   {
     "packageName": "com.katmoviehd.skystream",
     "name": "KatMovieHD",
-    "version": 18,
+    "version": 20,
     "baseUrl": "https://new.katmoviehd.top",
     "domains": [
       {
@@ -378,12 +378,12 @@
       "Anime"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.katmoviehd.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.katmoviehd.skystream.sky"
   },
   {
     "packageName": "com.movies4u.skystream",
     "name": "Movies4u",
-    "version": 9,
+    "version": 11,
     "baseUrl": "https://movies4u.fly",
     "domains": [
       {
@@ -410,12 +410,12 @@
       "Series"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.movies4u.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.movies4u.skystream.sky"
   },
   {
     "packageName": "com.movieshubhd.skystream",
     "name": "MoviesHubHD",
-    "version": 7,
+    "version": 9,
     "baseUrl": "https://www.movieshubhd.com",
     "description": "MoviesHubHD (movieshubhd.com) - the site's catalog (Latest Releases, Trending, Hindi Movies, Top Rated Movies & TV, genres) with direct streams from its player network: Hindi + English tracks, multi-audio, up to 4K, with subtitles where available. Hindi first; every link is checked before it is shown.",
     "authors": [
@@ -429,12 +429,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.movieshubhd.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.movieshubhd.skystream.sky"
   },
   {
     "packageName": "com.net77.skystream",
     "name": "Net77",
-    "version": 8,
+    "version": 10,
     "baseUrl": "https://net11.cc",
     "domains": [
       {
@@ -459,12 +459,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.net77.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.net77.skystream.sky"
   },
   {
     "packageName": "com.netmirror.skystream",
     "name": "NetMirror",
-    "version": 15,
+    "version": 17,
     "baseUrl": "https://netmirror.fast",
     "description": "NetMirror (netmirror.center) - Netflix-style catalog: Bollywood, Hollywood, Anime and Reality TV, heavy on Hindi content. Direct files per title/episode (up to 1080p) with English subtitles where available. Every link is checked before it is shown; working links come first.",
     "authors": [
@@ -478,12 +478,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.netmirror.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.netmirror.skystream.sky"
   },
   {
     "packageName": "com.nxsha.skystream",
     "name": "Nxsha",
-    "version": 4,
+    "version": 6,
     "baseUrl": "https://nxsha.space",
     "description": "Nxsha — movies, TV series and anime from nxsha.space: its own home rows (trending, country top 10, latest, top rated, genre and Netflix rows) and search, with the site's multi-server links (Nitro, Citadel, Prism, HubCloud, 4K-Hub, mahalala and more) in every audio track they offer, each link checked before it is shown.",
     "authors": [
@@ -497,12 +497,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.nxsha.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.nxsha.skystream.sky"
   },
   {
     "packageName": "com.pikahd.skystream",
     "name": "PikaHD",
-    "version": 10,
+    "version": 12,
     "baseUrl": "https://new.pikahd.co",
     "domains": [
       {
@@ -525,7 +525,7 @@
       "Series"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.pikahd.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.pikahd.skystream.sky"
   },
   {
     "packageName": "com.play4u.skystream",
@@ -556,12 +556,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.play4u.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.play4u.skystream.sky"
   },
   {
     "packageName": "com.rareanimes.skystream",
     "name": "RareAnimes",
-    "version": 12,
+    "version": 14,
     "baseUrl": "https://www.rareanimes.mov",
     "description": "RareAnimes / Rare Toons India (rareanimes.mov) - Hindi, Tamil, Telugu and Malayalam dubbed anime, cartoons and animated movies. Every audio language an episode has is listed (Hindi, Tamil, Telugu, Untouched NF/CR), played as direct HD files from the site's StreamBeta servers; each link is checked before it is shown.",
     "authors": [
@@ -579,12 +579,12 @@
       "Movie"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.rareanimes.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.rareanimes.skystream.sky"
   },
   {
     "packageName": "com.reelfren.skystream",
     "name": "ReelFren",
-    "version": 7,
+    "version": 9,
     "baseUrl": "https://reelfren.net",
     "domains": [
       {
@@ -619,12 +619,12 @@
       "Anime"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.reelfren.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.reelfren.skystream.sky"
   },
   {
     "packageName": "com.rivestream.plugin",
     "name": "RiveStream",
-    "version": 10,
+    "version": 12,
     "baseUrl": "https://rivestream.ru",
     "description": "RiveStream (rivestream.ru) - TMDB-powered catalog of movies and TV shows, streamed from rivestream's server backends (Citadel, Prvibd, River, Kutti, Gbru, HindiSk) plus MhPly, AwsPly, VidPi and HDHub as fallbacks. Hindi audio is listed first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali. Every link is checked before it is shown; working links come first.",
     "authors": [
@@ -643,12 +643,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.rivestream.plugin.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.rivestream.plugin.sky"
   },
   {
     "packageName": "com.ssr.skystream",
     "name": "SSR Movies",
-    "version": 14,
+    "version": 16,
     "baseUrl": "https://ssrmovies.surf",
     "domains": [
       {
@@ -685,12 +685,12 @@
       "Series"
     ],
     "isAdult": false,
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.ssr.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.ssr.skystream.sky"
   },
   {
     "packageName": "com.screenscape.skystream",
     "name": "ScreenScape",
-    "version": 6,
+    "version": 8,
     "baseUrl": "https://nxsha.space",
     "description": "ScreenScape (screenscape.me) - the site's catalog (Trending, Top 10, Netflix, Prime Video, JioHotstar, Hindi, K-Drama, Anime, Marvel, DC...) with its \"Scape\" server panel: 30+ servers per title (MbPly/MhPly/AwsPly/Citadel Hindi dubs, Nitro multi-audio, Prism, CastVid, 4K-Hub...). Hindi first; every link is checked before it is shown.",
     "authors": [
@@ -709,12 +709,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.screenscape.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.screenscape.skystream.sky"
   },
   {
     "packageName": "com.subdub.skystream",
     "name": "SubDubAnime",
-    "version": 10,
+    "version": 12,
     "baseUrl": "https://www.subdubanime.site",
     "description": "SubDubAnime (subdubanime.site) - Hindi and English dubbed/subbed anime: series, seasons and movies via the Blakite API. Every quality an episode has is offered (up to 1080p), highest first; each link is checked before it is shown.",
     "authors": [
@@ -728,12 +728,12 @@
       "TvSeries",
       "Movie"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.subdub.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.subdub.skystream.sky"
   },
   {
     "packageName": "com.vidbox.plugin",
     "name": "Vidbox",
-    "version": 9,
+    "version": 11,
     "baseUrl": "https://vidbox.vc",
     "description": "Vidbox (vidbox.vc) - TMDB-powered catalog of movies and TV shows (vidbox uses TMDB ids, so titles match 1:1). Streams come from the Nxsha multi-language servers. Hindi audio is listed first, then English, Tamil, Telugu, Urdu, Malayalam and Bengali. Every link is checked before it is shown; working links come first.",
     "authors": [
@@ -752,12 +752,12 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.vidbox.plugin.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.vidbox.plugin.sky"
   },
   {
     "packageName": "com.zxcstream.skystream",
     "name": "ZXCStream",
-    "version": 9,
+    "version": 11,
     "baseUrl": "https://vidstuck.cc",
     "description": "ZXCStream (zxcstream.com) - the site's catalog (Top 10, Netflix, HBO, Disney+, Apple TV+, Marvel, A24, Blumhouse...) with its ad-free Main Server (vidstuck): Orion (original audio + Hindi dub, up to 1080p), Daedalus and Atlas, with subtitles. Kept under the server's rate limit so the links play.",
     "authors": [
@@ -772,12 +772,12 @@
       "TvSeries",
       "Anime"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.zxcstream.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.zxcstream.skystream.sky"
   },
   {
     "packageName": "com.zenix.skystream",
     "name": "Zenix",
-    "version": 5,
+    "version": 7,
     "baseUrl": "https://zenix.website",
     "description": "Zenix — movies and web series from zenix.website: its own home rows (Top Rated, Top 10 on Netflix, Popular on Hotstar and Prime Video, Trending Now, New Releases) and search, with the site player's Orion links in every audio track it offers (Original, Hindi, Tamil, Telugu, French, Spanish… up to 1080p), each link checked before it is shown.",
     "authors": [
@@ -793,6 +793,6 @@
       "Movie",
       "TvSeries"
     ],
-    "url": "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/com.zenix.skystream.sky"
+    "url": "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/com.zenix.skystream.sky"
   }
 ]

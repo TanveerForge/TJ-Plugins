@@ -4,6 +4,6 @@
   "description": "TJ-Plugins for the Skystream",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/dist/plugins.json"
+    "https://raw.githubusercontent.com/TanveerForge/TJ-Plugins/main/dist/plugins.json"
   ]
 }
