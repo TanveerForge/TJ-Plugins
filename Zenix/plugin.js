@@ -59,21 +59,8 @@
         }
         if (st === 451) return 'HTTP 451';
         var body = String(r.body || '');
-        // an explicit answer from the site's own API ("This site is not allowed to embed the
-        // player", "denied") is a policy answer, not a network/region block — never report it
-        // as one, or the user is told to fix a network that is fine
-        if ((st === 401 || st === 403) && /^\s*\{/.test(body) && /"(error|message)"\s*:/.test(body) && !__NG_CF_BLOCK.test(body)) return '';
         // a Cloudflare ban/challenge the app could not solve (country, VPN or ISP range blocked by the site)
-        if ((st === 403 || st === 503 || st === 429 || st >= 520) && __NG_CF_BLOCK.test(body.slice(0, 30000))) {
-            // error 1010 = Cloudflare's browser-integrity check: it refuses the request's TLS
-            // fingerprint, not the user's network or country, so no DNS/VPN advice fits
-            if (/error code: 1010/i.test(body)) return 'the site refuses non-browser clients (Cloudflare error 1010)';
-            // Cloudflare's "Sorry, you have been blocked" WAF answer: fires on the request itself
-            // (app / non-browser client) on any network, so it is not a country or ISP block
-            if (/Sorry, you have been blocked|You are unable to access/i.test(body))
-                return 'the site\'s firewall blocks every app client (Sorry, you have been blocked)' + (__ngHost(reqUrl) ? ' at ' + __ngHost(reqUrl) : '');
-            return 'Cloudflare block (' + st + ')' + (__ngHost(reqUrl) ? ' at ' + __ngHost(reqUrl) : '');
-        }
+        if ((st === 403 || st === 503 || st === 429 || st >= 520) && __NG_CF_BLOCK.test(body.slice(0, 30000))) return 'Cloudflare block (' + st + ')';
         var fin = String(r.finalUrl || '');
         if (fin && __ngHost(fin) !== __ngHost(reqUrl) && __NG_BLOCK_HOST.test(__ngHost(fin))) return 'ISP block page';
         if (body.length < 40000 && !/cloudflare/i.test(body)) {
@@ -84,10 +71,8 @@
     }
     function __ngWhy(e) {
         e = String(e || '');
-        if (/error code: 1010|refuses non-browser/i.test(e)) return 'the site refuses every app and non-browser client (Cloudflare error 1010)';
-        if (/cloudflare/i.test(e) && /not allowed to embed/i.test(e)) return 'the site only allows its own website to play this';
         if (/cloudflare/i.test(e)) return 'the site\'s Cloudflare protection blocks your network or country';
-        if (/host lookup|ENOTFOUND|getaddrinfo|No address|EAI_|name resolution/i.test(e)) return 'host does not resolve any more' + (host ? ' (' + host + ')' : '') + ' - the site retired that domain';
+        if (/host lookup|ENOTFOUND|getaddrinfo|No address|EAI_|name resolution/i.test(e)) return 'host could not be resolved by the app runtime (DNS failure; domain status unconfirmed)';
         if (/refused|ECONNREFUSED/i.test(e)) return 'connection refused';
         if (/timed? ?out|timeout|ETIMEDOUT/i.test(e)) return 'timed out';
         if (/reset|ECONNRESET|closed|terminated|EOF|handshake|TLS|SSL|certificate|EPIPE|aborted/i.test(e)) return 'connection cut';
@@ -95,7 +80,7 @@
         return 'connection failed';
     }
     function __ngNote(host, why) {
-        __NG.fails.push({ host: host, why: __ngWhy(why), raw: String(why || '').slice(0, 160), t: Date.now() });
+        __NG.fails.push({ host: host, why: __ngWhy(why), t: Date.now() });
         if (__NG.fails.length > 60) __NG.fails.shift();
     }
     // a host that failed and was then reached another way is no longer an error
@@ -279,41 +264,51 @@
     var http_post = function (url, headers, body, cb) {
         return __ngRequest('POST', url, headers, body).then(function (r) { if (typeof cb === 'function') cb(r); return r; });
     };
-    // strong = the network itself refused the site (typical block); weak = only timeouts (may just be a slow/down site)
-    function __ngStrong(why) { return why !== 'timed out' && why !== 'connection failed' && !/verify you are human/i.test(why); }
+    // Only clear refusals are blocks. DNS failures, timeouts, and browser-only walls do not prove VPN/country restriction.
+    function __ngDNS(why) { return /DNS blocked|host does not resolve|host could not be resolved|DNS failure|name resolution/i.test(String(why || '')); }
+    function __ngStrong(why) { return why !== 'timed out' && why !== 'connection failed' && !__ngDNS(why) && !/verify you are human|refuses every app client/i.test(String(why || '')); }
     function __ngExplain(name, res, t0) {
         if (!res || res.success !== false) return res;
-        // the plugin already diagnosed this precisely (browser-only wall, dead domain, player refusal) - do not replace it
-        if (/refuses every app client|Cloudflare "verify you are human" wall|no plugin can|does not resolve any more|does not resolve/i.test(String(res.message || ''))) return res;
+        if (res.errorCode === 'NEEDS_UPDATE' || res.errorCode === 'CHECK_FAILED') return res;
         var recent = __NG.fails.filter(function (f) { return f.t >= t0 && !__ngIsRelayHost(f.host); });
         if (!recent.length) return res;
         var tip = ' Fix: phone Settings → Private DNS → dns.google (Android), or SkyStream Settings → Accounts, Network & Downloads → DNS over HTTPS → On' +
             (__NG.groups[0].length > 1 ? ', or pick another domain in this plugin\'s settings' : '') +
-            '. If it still fails, your provider blocks the site completely: use a VPN.';
+            '. If it still fails, try a VPN, which bypasses network-level blocking.';
         function hostsOf(list) { var hs = []; list.forEach(function (f) { if (hs.indexOf(f.host) < 0) hs.push(f.host); }); return hs.slice(0, 3).join(', '); }
         var site = recent.filter(function (f) { return __ngInGroup(f.host); });
+        var siteDns = site.filter(function (f) { return __ngDNS(f.why); });
         var siteStrong = site.filter(function (f) { return __ngStrong(f.why); });
+        if (siteDns.length && !siteStrong.length && name !== 'loadStreams') {
+            return { success: false, errorCode: 'SITE_UNREACHABLE',
+                message: hostsOf(siteDns) + ' could not be resolved by the app runtime (' + siteDns[siteDns.length - 1].why + '). This may be temporary DNS trouble or an inactive domain; it does not establish a VPN or country block. Try a verified current mirror or another provider.' };
+        }
         if (siteStrong.length) {
             return { success: false, errorCode: 'SITE_BLOCKED',
                 message: hostsOf(siteStrong) + ' is blocked on your network (' + siteStrong[siteStrong.length - 1].why +
-                    ') - that is why it works with a VPN.' + tip };
+                    ') - a VPN would bypass a network-level block.' + tip };
         }
         if (site.length && name !== 'loadStreams') {
+            var lastWhy = site[site.length - 1].why;
+            if (/verify you are human|refuses every app client/i.test(String(lastWhy || ''))) {
+                return { success: false, errorCode: 'SITE_UNREACHABLE',
+                    message: hostsOf(site) + ' is not responding (' + lastWhy + '). The site is behind a browser check no app client can pass - a VPN or DNS change will not help. Try again in a few minutes or use another provider.' };
+            }
             return { success: false, errorCode: 'SITE_UNREACHABLE',
-                message: hostsOf(site) + ' is not responding (' + site[site.length - 1].why + '). The site may be down or overloaded - ' +
-                    'try again in a few minutes. If it only works with a VPN, your provider is blocking it.' + tip };
+                message: hostsOf(site) + ' is not responding (' + lastWhy + '). The site may be down or overloaded - ' +
+                    'try again in a few minutes. If it only fails on this network, a network-level block is possible.' + tip };
         }
         if (name === 'loadStreams') {
             var strong = recent.filter(function (f) { return __ngStrong(f.why); });
+            var dnsHosts = recent.filter(function (f) { return __ngDNS(f.why); });
+            if (dnsHosts.length && !strong.length) {
+                return { success: false, errorCode: 'HOSTS_UNAVAILABLE',
+                    message: 'One or more video hosts (' + hostsOf(dnsHosts) + ') could not be resolved by the app runtime. This may be temporary DNS trouble or an inactive domain; it does not establish a VPN or country block. Retry later or use another provider.' };
+            }
             if (strong.length) {
-                // "Sorry, you have been blocked" is Cloudflare's anti-bot WAF answer: it fires on the
-                // request itself (app/non-browser client), on any network, so DNS/VPN advice is wrong
-                var bot = strong.filter(function (f) { return /error code: 1010|not allowed to embed|refuses non-browser|Sorry, you have been blocked|unable to access|firewall blocks every app/i.test(String(f.raw || '') + ' ' + f.why); });
-                if (bot.length) return { success: false, errorCode: 'PLAYER_OFFLINE',
-                    message: 'The video servers for this title (' + hostsOf(bot) + ') block every app client at their Cloudflare firewall, so they only play inside the site\'s own website. This is not a network block and a VPN or DNS change will not help — open the site itself for this title.' };
                 return { success: false, errorCode: 'HOSTS_BLOCKED',
                     message: 'The video servers for this title (' + hostsOf(strong) + ') are blocked on your network (' +
-                        strong[strong.length - 1].why + ') - that is why it works with a VPN.' + tip };
+                        strong[strong.length - 1].why + ') - a VPN would bypass a network-level block.' + tip };
             }
         }
         return res;
