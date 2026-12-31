@@ -2,10 +2,10 @@
 
 # TJ-Plugins for SkyStream
 
-**Movies, web series, anime and Asian dramas — 30 plugins, every link checked before it plays.**
+**Movies, web series, anime and Asian dramas — 31 plugins, every link checked before it plays.**
 
-[![Plugins](https://img.shields.io/badge/plugins-30-6f42c1?style=flat-square)](#plugins)
-[![All-in-one](https://img.shields.io/badge/all--in--one-28_sites-0a7cff?style=flat-square)](#all-in-one)
+[![Plugins](https://img.shields.io/badge/plugins-31-6f42c1?style=flat-square)](#plugins)
+[![All-in-one](https://img.shields.io/badge/all--in--one-29_sites-0a7cff?style=flat-square)](#all-in-one)
 [![Build](https://github.com/Skywave22/TJ-Plugins/actions/workflows/build.yml/badge.svg?style=flat-square)](https://github.com/Skywave22/TJ-Plugins/actions/workflows/build.yml)
 [![Changelog](https://img.shields.io/badge/release_notes-changelog-2ea44f?style=flat-square)](CHANGELOG.md)
 
@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/Skywave22/TJ-Plugins/main/repo.json
 
 ## ⭐ All-in-one
 
-**Install this if you only want one plugin.** It embeds **28 of the 30 plugins** below (all except ReelFren and HiStream, whose servers are already inside it through ScreenScape) and behaves like a single, very well-stocked source.
+**Install this if you only want one plugin.** It embeds **29 of the 31 plugins** below (all except ReelFren and HiStream, whose servers are already inside it through ScreenScape) and behaves like a single, very well-stocked source.
 
 | | |
 |---|---|
@@ -57,56 +57,57 @@ All-in-one rebuilds itself automatically whenever any plugin inside it is update
 
 | Plugin | Version | Site | What you get | Audio |
 |---|:-:|---|---|---|
-| **321Movies UK** | v6 | 321movies.xyz | TMDB catalogue, HLS sources from the site's player (Cascade, StreamAggregator, Surge, Movy) | en, hi |
-| **Bingr** | v1 | bingr.one | Movies, TV and anime: Prism multi-audio up to 1080p, Edge, Nimbus, Citadel dubs, subtitles in 20 languages | hi, en, ta, te, kn |
-| **CineHD** | v12 | cinehd.vc | Many servers per title, Hindi servers first | en, hi |
-| **CineJoy** | v7 | cinejoy.pk | Netflix and Prime Video rows, lots of servers | en, hi |
-| **Cinezo** | v3 | cinezo.gd | Netflix, Prime, HBO and Disney+ rows; Hindi dubs and multi-audio up to 4K | hi, en, ta, te |
-| **FMoviess** | v8 | fmoviess.tv | Movies, series and anime with subtitles | en |
-| **HiCine** | v12 | hicine.sbs | Bollywood, Hollywood, web series, K-drama and anime | hi, en |
-| **HiStream** | v2 | histream.lol | Hindi first, 9 platform rows (Netflix, Prime, JioHotstar, ZEE5, SonyLIV…), up to 4K | hi, en, ta, te, ko, ja |
-| **MoviesHubHD** | v3 | movieshubhd.com | Latest, Trending, Hindi and Top Rated rows, direct streams with subtitles | hi, en |
-| **Net77** | v4 | net77.cc | The original NetMirror: Netflix, Prime Video and JioHotstar rows; 1080p in every audio track the title has | hi, en, ta, te, ko, ja |
-| **NetMirror** | v11 | netmirror.center | Netflix-style catalogue: Bollywood, Hollywood, anime, reality TV | en, hi |
-| **Nxsha** | v1 | nxsha.space | The site's own rows and search; Nitro, Citadel, Prism, HubCloud, 4K-Hub and more | en, hi, ta, te |
-| **RiveStream** | v7 | rivestream.ru | Hindi first, seven audio languages | hi, en, ta, te, ur, ml, bn |
-| **ScreenScape** | v3 | screenscape.me | 30+ servers per title, Netflix / Prime / JioHotstar rows | hi, en, ta, te, ko, ja |
-| **Vidbox** | v6 | vidbox.vc | Hindi first, seven audio languages | hi, en, ta, te, ur, ml, bn |
-| **Zenix** | v1 | zenix.website | Site player links in every audio track (Original, Hindi, Tamil, Telugu, French, Spanish…) up to 1080p | en, hi, ta, te |
-| **ZXCStream** | v4 | zxcstream.com | Ad-free servers with Hindi dub, Top 10 / Netflix / HBO / Disney+ / Apple TV+ rows | en, hi |
+| **321Movies UK** | v12 | 321movies.xyz | TMDB catalogue, HLS sources from the site's player (Cascade, StreamAggregator, Surge, Movy) | en, hi |
+| **Bingr** | v8 | bingr.one | Movies, TV and anime: Prism multi-audio up to 1080p, Edge, Nimbus, Citadel dubs, subtitles in 20 languages | hi, en, ta, te, kn |
+| **CineHD** | v17 | cinehd.vc | Many servers per title, Hindi servers first | en, hi |
+| **CineJoy** | v12 | cinejoy.pk | Netflix and Prime Video rows, lots of servers | en, hi |
+| **Cinezo** | v9 | cinezo.gd | Netflix, Prime, HBO and Disney+ rows; Hindi dubs and multi-audio up to 4K | hi, en, ta, te |
+| **FMoviess** | v13 | fmoviess.tv | Movies, series and anime with subtitles | en |
+| **HiCine** | v18 | hicine.sbs | Bollywood, Hollywood, web series, K-drama and anime | hi, en |
+| **HiStream** | v7 | histream.lol | Hindi first, 9 platform rows (Netflix, Prime, JioHotstar, ZEE5, SonyLIV…), up to 4K | hi, en, ta, te, ko, ja |
+| **MoviesHubHD** | v9 | movieshubhd.com | Latest, Trending, Hindi and Top Rated rows, direct streams with subtitles | hi, en |
+| **Net77** | v10 | net77.cc | The original NetMirror: Netflix, Prime Video and JioHotstar rows; 1080p in every audio track the title has | hi, en, ta, te, ko, ja |
+| **NetMirror** | v17 | netmirror.center | Netflix-style catalogue: Bollywood, Hollywood, anime, reality TV | en, hi |
+| **Nxsha** | v6 | nxsha.space | The site's own rows and search; Nitro, Citadel, Prism, HubCloud, 4K-Hub and more | en, hi, ta, te |
+| **Play4u** | v6 | play4u.org | Multi-audio movies & series up to 1080p — stream unlocking is currently limited by a site challenge, and the plugin says so clearly instead of showing broken links | en, hi, ta, te, ml, kn |
+| **RiveStream** | v12 | rivestream.ru | Hindi first, seven audio languages | hi, en, ta, te, ur, ml, bn |
+| **ScreenScape** | v8 | screenscape.me | 30+ servers per title, Netflix / Prime / JioHotstar rows | hi, en, ta, te, ko, ja |
+| **Vidbox** | v11 | vidbox.vc | Hindi first, seven audio languages | hi, en, ta, te, ur, ml, bn |
+| **Zenix** | v7 | zenix.website | Site player links in every audio track (Original, Hindi, Tamil, Telugu, French, Spanish…) up to 1080p | en, hi, ta, te |
+| **ZXCStream** | v11 | zxcstream.com | Ad-free servers with Hindi dub, Top 10 / Netflix / HBO / Disney+ / Apple TV+ rows | en, hi |
 
 ### 🇮🇳 Bollywood & Hindi dubbed
 
 | Plugin | Version | Site | What you get | Audio |
 |---|:-:|---|---|---|
-| **CineFreak** | v11 | cinefreak.ch | Hindi, English and dual-audio movies, web series, K-drama · needs SkyStream 2.9.0+ for the site player | hi, en |
-| **KatMovieHD** | v13 | katmoviehd.top | Hollywood movies and web series in Hindi dubbed / dual audio | hi, en |
-| **KMMovies** | v1 | kmmovies.beer | Bollywood, Hollywood and South movies (new home of Khatrimaza), direct files up to 1080p | hi, en |
-| **Movies4u** | v3 | new7.movies4u.garden | Bollywood, Hollywood, South, web series, multi-audio player | hi, en, ta, te +4 |
-| **SSR Movies** | v9 | ssrmovies.surf | Hindi dubbed and dual-audio movies, web series, daily shows | hi, en |
+| **CineFreak** | v17 | cinefreak.ch | Hindi, English and dual-audio movies, web series, K-drama · needs SkyStream 2.9.0+ for the site player | hi, en |
+| **KatMovieHD** | v20 | katmoviehd.top | Hollywood movies and web series in Hindi dubbed / dual audio | hi, en |
+| **KMMovies** | v8 | kmmovies.beer | Bollywood, Hollywood and South movies (new home of Khatrimaza), direct files up to 1080p | hi, en |
+| **Movies4u** | v11 | new7.movies4u.garden | Bollywood, Hollywood, South, web series, multi-audio player | hi, en, ta, te +4 |
+| **SSR Movies** | v16 | ssrmovies.surf | Hindi dubbed and dual-audio movies, web series, daily shows | hi, en |
 
 ### 🍥 Anime
 
 | Plugin | Version | Site | What you get | Audio |
 |---|:-:|---|---|---|
-| **AniHype** | v1 | anihype.sbs | Six servers: TryEmbed, Katana, Uqload, Orion (8 languages, HEVC) and Mikaza Hindi dub | ja, en, hi, ta, te |
-| **DesiDubAnime** | v3 | desidubanime.me | Hindi, Tamil and Telugu dubbed anime — series and movies | hi, ta, te |
-| **PikaHD** | v5 | new.pikahd.co | Anime in Hindi dub, dual audio and English subbed | hi, en, ja |
-| **RareAnimes** | v9 | rareanimes.mov | Hindi, Tamil, Telugu and Malayalam dubbed anime and animated movies | hi, ta, te, ml |
-| **SubDubAnime** | v7 | subdubanime.site | Hindi and English dubbed anime, up to 1080p | hi, en |
+| **AniHype** | v8 | anihype.sbs | Six servers: TryEmbed, Katana, Uqload, Orion (8 languages, HEVC) and Mikaza Hindi dub | ja, en, hi, ta, te |
+| **DesiDubAnime** | v8 | desidubanime.me | Hindi, Tamil and Telugu dubbed anime — series and movies | hi, ta, te |
+| **PikaHD** | v12 | new.pikahd.co | Anime in Hindi dub, dual audio and English subbed | hi, en, ja |
+| **RareAnimes** | v14 | rareanimes.mov | Hindi, Tamil, Telugu and Malayalam dubbed anime and animated movies | hi, ta, te, ml |
+| **SubDubAnime** | v12 | subdubanime.site | Hindi and English dubbed anime, up to 1080p | hi, en |
 
 ### 🌸 Asian dramas
 
 | Plugin | Version | Site | What you get | Audio |
 |---|:-:|---|---|---|
-| **KatDrama** | v3 | new.katdrama.my | Korean and Chinese dramas and movies, Hindi and dual audio | hi, en, ko, zh |
-| **KDramaMaza** | v11 | kdramasmaza.net | Korean, Chinese, Turkish and Japanese dramas, Hindi / Urdu dubbed | hi, ur, en |
+| **KatDrama** | v10 | new.katdrama.my | Korean and Chinese dramas and movies, Hindi and dual audio | hi, en, ko, zh |
+| **KDramaMaza** | v19 | kdramasmaza.net | Korean, Chinese, Turkish and Japanese dramas, Hindi / Urdu dubbed | hi, ur, en |
 
 ### 📱 Short dramas
 
 | Plugin | Version | Site | What you get | Audio |
 |---|:-:|---|---|---|
-| **ReelFren** | v3 | reelfren.com | Vertical short dramas from 30+ apps (ReelShort, DramaBox, ShortMax, NetShort…), plus WeTV / iQIYI and anime, with subtitles | en |
+| **ReelFren** | v9 | reelfren.com | Vertical short dramas from 30+ apps (ReelShort, DramaBox, ShortMax, NetShort…), plus WeTV / iQIYI and anime, with subtitles | en |
 
 ---
 
